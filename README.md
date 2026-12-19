@@ -4,7 +4,6 @@ An AI assistant that helps a small business get paid. It answers questions about
 
 **The problem.** Razorpay's [Fix My Itch](https://razorpay.com/m/fix-my-itch/) list of problems Indian founders want solved includes micro-SMEs losing 10+ hours a week to invoice management, and SMEs struggling with payment terms from larger buyers. This project builds for one such business: Meera Packaging Solutions, a fictional Pune supplier with 40 buyers, 275 invoices and 40 written contracts.
 
-> Demo: `docs/demo.gif` (add your recording here)
 
 ## What it can do
 
